@@ -2,6 +2,14 @@
 
 Sigil is a native Apple-platform project in pre-alpha. The current implementation is the Phase 1 foundation: a Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, local-only diagnostics, privacy guardrails, and a bounded deterministic visible-glyph service.
 
+## Current Product Direction
+
+The repository's [current project plan](https://github.com/flynn33/Sigil/blob/main/docs/project-plan.md) and [product roadmap](https://github.com/flynn33/Sigil/blob/main/docs/roadmap.md), revised October 10, 2026, describe remaining product work. ASH cosmological mathematics must determine structural identity and canonical form. The retained workflow includes personal input, standard numerology, ASH/APS resolution, applicable Aeostara health checks, WRW interpretation, a separate local PersonalCodex, canonical Sigil generation, presentation-only Flare, and user-initiated export.
+
+The additional personal-data embedding and embedded-record recovery requirement is **removed, not deferred**, under [SIGIL-DEC-2026-10-10-NO-EMBEDDING](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md). Internal mathematical geometry, source data and binaries, digest integrity, valid safety recovery, and Flare separation remain. A mandatory hidden payload, metadata carrier, or replacement sidecar must not reinstate the removed feature.
+
+The next approved engineering action is the read-only ASH source trace from `SigilVisibleGlyphService.makeHiddenGeometry(for:)`, recorded as `SIGIL-DEC-2026-10-09-ASH-TRACE`. That investigation remains incomplete; this planning synchronization does not select a formula change or implement the remaining roadmap.
+
 ## Project State
 
 | Area | Current state |

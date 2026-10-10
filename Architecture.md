@@ -2,6 +2,12 @@
 
 Sigil is organized as a small native Apple-platform runtime with strict module ownership. The app shell is intentionally thin. Services own evidence, status, and bounded artifact logic. The UI consumes prepared dashboard state and does not own product authority rules.
 
+## Current Implementation And Product Direction
+
+This page describes the implemented Phase 1 foundation. The [current project plan](https://github.com/flynn33/Sigil/blob/main/docs/project-plan.md) and [roadmap](https://github.com/flynn33/Sigil/blob/main/docs/roadmap.md) describe remaining identity, PersonalCodex, storage, editor, and export work. The next approved investigation traces the existing glyph path to governing ASH mathematics before a formula change. It does not mandate replacement of Forsetti or a rewrite of upstream systems.
+
+The additional personal-payload embedding/recovery requirement is [removed](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md). Internal mathematical geometry, canonical state, integrity checks, validation, and presentation-only Flare remain distinct responsibilities. PersonalCodex remains a separate planned local record; it is not a payload the glyph must carry.
+
 ## Layer Map
 
 ```mermaid

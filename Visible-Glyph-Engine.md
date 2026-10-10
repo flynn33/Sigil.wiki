@@ -2,6 +2,12 @@
 
 The visible-glyph engine is the first bounded artifact surface in Sigil. It is deterministic, local, digest-linked, and quality-gated.
 
+## Mathematical Direction And Removed Payload Requirement
+
+The [current project plan](https://github.com/flynn33/Sigil/blob/main/docs/project-plan.md) requires source-backed ASH cosmological mathematics to determine canonical form. The existing [`makeHiddenGeometry(for:)`](https://github.com/flynn33/Sigil/blob/main/Sources/RFSigilVisibleGlyph/SigilVisibleGlyphService.swift) constructs local values from profile digests, including a state labeled `local_stable_basis`. That label and digest linkage do not establish the final ASH resolver or mathematical conformance. The approved read-only source trace must map the path's outputs to governing mathematics, canonical data, and applicable binary artifacts before a formula change.
+
+An additional personal-data carrier, encoder/decoder, or embedded-payload recovery layer is [removed, not deferred](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md). `HiddenCanonicalGeometry`, mathematical intermediate state, structured in-process values, digest linkage, local artifact validation, and Flare isolation remain. The requirement change does not establish that a personal-payload encoder exists in the current source or authorize application-code or test removal.
+
 ## End-To-End Flow
 
 ```mermaid

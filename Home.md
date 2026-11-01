@@ -1,63 +1,27 @@
-# Sigil Wiki
+# Sigil — Project Wiki
 
-Sigil is a native Apple-platform project in pre-alpha. The current implementation is the Phase 1 foundation: a Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, local-only diagnostics, privacy guardrails, and a bounded deterministic visible-glyph service.
+Sigil is a native, local-first iOS application for deterministic ASH/WRW identity interpretation and Sigil generation. The canonical sigil form derives from ASH cosmological mathematics.
 
-## Current Product Direction
+**Current state:** version `PA.0.1.0` (pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, local-only diagnostics, and a bounded deterministic visible-glyph service.
 
-The repository's [current project plan](https://github.com/flynn33/Sigil/blob/main/docs/project-plan.md) and [product roadmap](https://github.com/flynn33/Sigil/blob/main/docs/roadmap.md), revised October 10, 2026, describe remaining product work. ASH cosmological mathematics must determine structural identity and canonical form. The retained workflow includes personal input, standard numerology, ASH/APS resolution, applicable Aeostara health checks, WRW interpretation, a separate local PersonalCodex, canonical Sigil generation, presentation-only Flare, and user-initiated export.
+The repository documentation is the authoritative reference; these wiki pages are a narrative view for broader review.
 
-The additional personal-data embedding and embedded-record recovery requirement is **removed, not deferred**, under [SIGIL-DEC-2026-10-10-NO-EMBEDDING](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md). Internal mathematical geometry, source data and binaries, digest integrity, valid safety recovery, and Flare separation remain. A mandatory hidden payload, metadata carrier, or replacement sidecar must not reinstate the removed feature.
+## Documentation map
 
-The next approved engineering action is the read-only ASH source trace from `SigilVisibleGlyphService.makeHiddenGeometry(for:)`, recorded as `SIGIL-DEC-2026-10-09-ASH-TRACE`. That investigation remains incomplete; this planning synchronization does not select a formula change or implement the remaining roadmap.
-
-## Project State
-
-| Area | Current state |
+| Topic | Canonical repository page |
 | --- | --- |
-| Version | `PA.0.1.0` |
-| Stage | Pre-alpha |
-| Primary app surface | iOS dashboard |
-| Runtime pattern | Public Forsetti module registration |
-| UI ownership | Exactly one SwiftUI UI module |
-| Service modules | APS, Aeostara, visible glyph, source authority, pipeline placeholder, privacy/security, diagnostics |
-| Visible glyphs | Deterministic local foundation with digest linkage and quality gates |
-| Privacy posture | No analytics SDK, backend endpoint, or personal-data network client |
+| Product plan | `docs/project-plan.md` |
+| Roadmap | `docs/roadmap.md` |
+| Architecture and module map | [Architecture](Architecture) · `docs/architecture.md` |
+| Visible glyph engine and visual evidence | [Visible Glyph](Visible-Glyph) · `docs/visible-glyph-engine.md` |
+| Verification and guardrails | [Release Governance](Release-Governance) · `docs/verification.md` |
+| Version policy | [Release Governance](Release-Governance) · `docs/release/version-policy.md` |
+| No personal-data embedding decision | `docs/decisions/2026-10-10-no-personal-data-embedding.md` |
+| Phase 1 implementation history | `docs/phase1/implementation-plan.md` |
 
-## System Overview
+## Standing boundaries
 
-```mermaid
-flowchart TB
-    App["SigilApp"]
-    Dashboard["Phase 1 Dashboard"]
-    Runtime["Runtime Assembly"]
-    Registry["Forsetti Module Registry"]
-    Status["Status And Evidence Layer"]
-    Glyph["Visible Glyph Engine"]
-    Guardrails["Project Guardrails"]
-
-    App --> Dashboard
-    Dashboard --> Runtime
-    Runtime --> Registry
-    Runtime --> Status
-    Runtime --> Glyph
-    Status --> Guardrails
-    Glyph --> Guardrails
-```
-
-## Wiki Index
-
-- [[Architecture]]
-- [[Runtime Modules]]
-- [[Visible Glyph Engine]]
-- [[Source Authority And Boundaries]]
-- [[Privacy Security And Guardrails]]
-- [[Verification And Release Governance]]
-- [[Visual Evidence]]
-
-## Phase 1 Boundary
-
-Sigil currently implements the foundation and visible-glyph artifact service only. The full identity pipeline, standard numerology calculation, celestial name generation, WRW lore generation, personal artifact package generation, Sigil Flare export/editor workflows, final export bundles, analytics, backend upload, and personal-data network flows are intentionally unavailable.
-
-## Review Path
-
-Start with [[Architecture]] for the system shape, then read [[Visible Glyph Engine]] for artifact logic, [[Privacy Security And Guardrails]] for enforcement, and [[Verification And Release Governance]] for release discipline.
+- Personal data is processed on device; no analytics, no app backend, no personal-data upload.
+- The removed personal-data embedding requirement stays removed (not deferred); no hidden payload, encoder/decoder, or sidecar.
+- Flare is presentation-only and never mutates canonical identity.
+- Development builds and local verification only; candidate/distribution builds and releases are operator work.

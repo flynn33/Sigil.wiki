@@ -1,0 +1,35 @@
+# Architecture and Module Map
+
+Sigil consumes Forsetti as a sealed runtime dependency and keeps application-owned modules separate from it. The runtime composes eight registered modules (one UI module, seven service modules) through public Forsetti module registration.
+
+## Module map
+
+| Module | Role | Capability posture |
+| --- | --- | --- |
+| `RFSigilUIModule` | SwiftUI Phase 1 dashboard (only UI module) | View injection only |
+| `RFSigilAPSIntegration` | APS evidence and conformance gateway | No network, telemetry, or API capability |
+| `RFSigilAeostaraIntegration` | Aeostara platform and baseline gateway | No network, telemetry, or API capability |
+| `RFSigilVisibleGlyph` | Local visible-glyph artifact service | No network, telemetry, or API capability |
+| `RFSigilSourceAuthority` | Source hierarchy and boundary reporting | No network, telemetry, or API capability |
+| `RFSigilPipelinePlaceholder` | Explicit unavailable pipeline response | No network, telemetry, or API capability |
+| `RFSigilPrivacySecurity` | Local-first privacy status | Security capability only |
+| `RFSigilDiagnostics` | Local diagnostic aggregation | Diagnostics capability only |
+
+Shared status, evidence, and artifact types live in `RFSigilCoreModels`; `RFSigilForsettiModules` owns the module catalog (descriptors, manifests, schema `1.1`, capability declarations, registration); `RFSigilRuntime` composes the services; `SigilApp` is the app shell.
+
+## Composition summary
+
+1. APS gateway reports source coverage and conformance status.
+2. Aeostara gateway reports platform accessibility, baseline pinning, and fail-closed health decisions.
+3. Visible-glyph service reports bounded deterministic artifact capability.
+4. Source authority service preserves ASH, YWE, APS, WRW, and Sigil layer boundaries.
+5. Pipeline placeholder states the final pipeline is unavailable.
+6. Privacy/security service reports the local-only posture.
+7. Diagnostics service aggregates evidence locally.
+8. The dashboard renders the composed status through the single UI module.
+
+## Forsetti boundary
+
+Sigil uses public Forsetti APIs only (`ModuleDescriptor`, `ModuleManifest`, `ModuleRegistry`, `ForsettiRuntime`, capability declarations, UI contribution descriptors). Forsetti internals are never copied, forked, or patched inside Sigil. The Forsetti dependency is pinned to an immutable revision declared in `Package.swift`.
+
+Full detail: [`docs/architecture.md`](https://github.com/flynn33/Sigil/blob/main/docs/architecture.md).

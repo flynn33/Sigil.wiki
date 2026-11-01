@@ -1,1 +1,27 @@
-test
+# Sigil — Project Wiki
+
+Sigil is a native, local-first iOS application for deterministic ASH/WRW identity interpretation and Sigil generation. The canonical sigil form derives from ASH cosmological mathematics.
+
+**Current state:** version `PA.0.1.0` (pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, local-only diagnostics, and a bounded deterministic visible-glyph service.
+
+The repository documentation is the authoritative reference; these wiki pages are a narrative view for broader review.
+
+## Documentation map
+
+| Topic | Canonical repository page |
+| --- | --- |
+| Product plan | `docs/project-plan.md` |
+| Roadmap | `docs/roadmap.md` |
+| Architecture and module map | [Architecture](Architecture) · `docs/architecture.md` |
+| Visible glyph engine and visual evidence | [Visible Glyph](Visible-Glyph) · `docs/visible-glyph-engine.md` |
+| Verification and guardrails | [Release Governance](Release-Governance) · `docs/verification.md` |
+| Version policy | [Release Governance](Release-Governance) · `docs/release/version-policy.md` |
+| No personal-data embedding decision | `docs/decisions/2026-10-10-no-personal-data-embedding.md` |
+| Phase 1 implementation history | `docs/phase1/implementation-plan.md` |
+
+## Standing boundaries
+
+- Personal data is processed on device; no analytics, no app backend, no personal-data upload.
+- The removed personal-data embedding requirement stays removed (not deferred); no hidden payload, encoder/decoder, or sidecar.
+- Flare is presentation-only and never mutates canonical identity.
+- Development builds and local verification only; candidate/distribution builds and releases are operator work.

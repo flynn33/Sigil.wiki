@@ -25,4 +25,6 @@ Fixture SVGs and the snapshot summary live in `ProjectEvidence/visible-glyph-sna
 
 An additional personal-data carrier, encoder/decoder, or payload-recovery layer is **not** required (decision `SIGIL-DEC-2026-10-10-NO-EMBEDDING`). "Payload" in engine documentation means structured in-process values. Hidden geometry, digest linkage, mathematical transforms, and Flare isolation remain.
 
+The completed ASH source trace (`SIGIL-DEC-2026-10-09-ASH-TRACE`) records the behavior above as a bounded local digest-derived foundation: the identity-bearing intermediates are evidenced local substitutions relative to the governing ASH mathematics, whose canonical form the product direction requires. The results and the draft (not accepted) smallest next change are in [ASH Trace](ASH-Trace) and `docs/ash-trace/` in the repository.
+
 Full detail: [`docs/visible-glyph-engine.md`](https://github.com/flynn33/Sigil/blob/main/docs/visible-glyph-engine.md) · [decision record](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md).

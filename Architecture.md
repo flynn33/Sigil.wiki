@@ -32,4 +32,8 @@ Shared status, evidence, and artifact types live in `RFSigilCoreModels`; `RFSigi
 
 Sigil uses public Forsetti APIs only (`ModuleDescriptor`, `ModuleManifest`, `ModuleRegistry`, `ForsettiRuntime`, capability declarations, UI contribution descriptors). Forsetti internals are never copied, forked, or patched inside Sigil. The Forsetti dependency is pinned to an immutable revision declared in `Package.swift`.
 
+## Identity layer status (ASH source trace)
+
+The completed ASH source trace records the current identity layer — state, orbit class, plane vector, wolf balance, ancestry, celestial basis, anchors, edges, candidates, vector paths — as local digest-derived substitutions relative to the governing ASH mathematics, while the product direction requires the canonical form to derive from that mathematics. The results, the four unresolved owner decisions, and the draft (not accepted) smallest next change are recorded in [ASH Trace](ASH-Trace) and `docs/ash-trace/` in the repository.
+
 Full detail: [`docs/architecture.md`](https://github.com/flynn33/Sigil/blob/main/docs/architecture.md).

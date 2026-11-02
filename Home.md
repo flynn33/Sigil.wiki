@@ -14,6 +14,7 @@ The repository documentation is the authoritative reference; these wiki pages ar
 | Roadmap | `docs/roadmap.md` |
 | Architecture and module map | [Architecture](Architecture) · `docs/architecture.md` |
 | Visible glyph engine and visual evidence | [Visible Glyph](Visible-Glyph) · `docs/visible-glyph-engine.md` |
+| ASH source trace (complete 2026-11-02) | [ASH Trace](ASH-Trace) · `docs/ash-trace/` |
 | Verification and guardrails | [Release Governance](Release-Governance) · `docs/verification.md` |
 | Version policy | [Release Governance](Release-Governance) · `docs/release/version-policy.md` |
 | No personal-data embedding decision | `docs/decisions/2026-10-10-no-personal-data-embedding.md` |

@@ -18,6 +18,18 @@ The approved read-only ASH source trace (`SIGIL-DEC-2026-10-09-ASH-TRACE`, amend
 - **16 evidenced local substitutions** — the identity layer (ASH state, orbit class, plane vector, wolf balance, ancestry, celestial basis, anchors, edges, candidates, vector paths) and several numerology/input treatments derive locally from profile digests rather than from the cited governing behavior.
 - **4 unresolved owner decisions**, each with recorded retrieval evidence — weekday role, location/geocoding scope, parents' birth-order rule, and master-number policy. An additional material source conflict (ASH-Model 8+1 parity structure versus APS full-9D realignment) is recorded with both citations and is not resolved by the trace.
 
+## Post-trace corrections and follow-on design work (Package 01, 2026-11-03/04)
+
+The Package 01 remediation record (owner decision `SIGIL-DEC-2026-11-03-AUTONOMOUS-SEQUENCE`) corrected and extended the trace record and published the follow-on design work, at commit [`06e173a`](https://github.com/flynn33/Sigil/commit/06e173aadc4a928c04a2b02a3d880dfc33ffb0f2):
+
+- **Codeword tables (R-01):** the serialized ASH-Model and APS codeword tables are not identical; they agree exactly under a documented final-two-coordinate swap (one-based `x8 = 0` versus zero-based `b8 = 0`), and the 8+1 versus full-9D framing is reconciled as a domain distinction (the reference application's 256-state integrity subset inside the 512-state `F2^9` universe versus the APS R1 model).
+- **Topology and grammar (R-03):** the semantic branch tree (121 nodes / 81 leaves) is separated from the independent rendering L-system (625 forward symbols at depth 4); neither count is an invented visible-glyph invariant.
+- **Baseline identity (R-04):** the 39-character baseline hash was a transcription error; the corrected 40-character Git identity is `53ba4895cdea2cb5d91888c369e1f980a2580067`.
+- **Dashboard text (R-06):** the stale module-count text recorded in F-10 is fixed; dashboard status now derives the counts from registration/catalog (1 UI, 7 service modules) and the APS card states recorded conformance evidence.
+- **Follow-on design work:** the identity/input treatment specification (`docs/design/identity-input-treatment.md`) resolves the four recorded decision topics as documented product-owned design decisions, and the system realization contracts (`docs/system-realization/`) validate the required pre-dependency contracts.
+
+The corrections are recorded in the trace ledger (`corrections_2026_11_03` field) and in the findings document; the historical trace text is preserved.
+
 ## What the trace does not do
 
 - It changes no application source, tests, dependencies, versions, or native project configuration.
@@ -28,5 +40,7 @@ The approved read-only ASH source trace (`SIGIL-DEC-2026-10-09-ASH-TRACE`, amend
 ## Verification
 
 Fresh 2026-11-02 runs at the examined baseline: 22/22 iOS-simulator tests passed; Debug iOS-simulator build `BUILD SUCCEEDED` with 0 errors and 0 project-code warnings; repository guardrails, version guard, attribution guard, guard unit tests, and the verification wrapper all passed. Raw logs are kept outside the repository and cited by measured SHA-256 in the ledger.
+
+Fresh 2026-11-04 run at `PA.0.1.1` (build 2): 33/33 Swift package tests and 33/33 iOS-simulator tests; Debug iOS-simulator build `BUILD SUCCEEDED` with 0 errors and 0 project-code warnings; strict project guardrails, version guard, attribution guard, and guard unit tests all passed. See `docs/verification.md` in the repository.
 
 See [Release Governance](Release-Governance) for the standing verification standard and [Visible Glyph](Visible-Glyph) for the current engine behavior.

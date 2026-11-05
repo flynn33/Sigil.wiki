@@ -2,7 +2,7 @@
 
 Sigil is a native, local-first iOS application for deterministic ASH/WRW identity interpretation and Sigil generation. The canonical sigil form derives from ASH cosmological mathematics.
 
-**Current state:** version `PA.0.1.1` (build 2, pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, bounded local diagnostic capture and export, and a bounded deterministic visible-glyph service.
+**Current state:** version `PA.0.2.0` (build 3, pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, bounded local diagnostic capture and export, the standard numerology and ASH/APS identity resolution, and a bounded deterministic visible-glyph service (final ASH glyph materialization pending).
 
 The repository documentation is the authoritative reference; these wiki pages are a narrative view for broader review.
 

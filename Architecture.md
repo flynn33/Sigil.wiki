@@ -21,7 +21,7 @@ Shared status, evidence, and artifact types live in `RFSigilCoreModels`; `RFSigi
 
 1. APS gateway reports source coverage and conformance status.
 2. Aeostara gateway reports platform accessibility, baseline pinning, and fail-closed health decisions.
-3. Visible-glyph service reports bounded deterministic artifact capability.
+3. Visible-glyph service resolves the source-backed identity (numerology, nine-bit ASH state/orbit/classification, wolf balance) and reports bounded deterministic artifact capability; it instruments the resolution as the tracked operation `sigil.identity.resolve` through the diagnostic collector.
 4. Source authority service preserves ASH, YWE, APS, WRW, and Sigil layer boundaries.
 5. Pipeline placeholder states the final pipeline is unavailable.
 6. Privacy/security service reports the local-only posture.
@@ -34,6 +34,6 @@ Sigil uses public Forsetti APIs only (`ModuleDescriptor`, `ModuleManifest`, `Mod
 
 ## Identity layer status (ASH source trace)
 
-The completed ASH source trace records the current identity layer — state, orbit class, plane vector, wolf balance, ancestry, celestial basis, anchors, edges, candidates, vector paths — as local digest-derived substitutions relative to the governing ASH mathematics, while the product direction requires the canonical form to derive from that mathematics. The four unresolved topics were resolved in the Package 01 planning pass as documented product-owned design decisions (`docs/design/identity-input-treatment.md`), with the required system realization contracts in `docs/system-realization/`; the draft (not accepted) smallest next change remains recorded in [ASH Trace](ASH-Trace) and `docs/ash-trace/` in the repository.
+Package 02 (published 2026-11-04 at `PA.0.2.0` / build 3) implemented the source-backed identity layer, resolving the digest-derived substitution the trace had identified: the standard numerology bridge and the ASH state/orbit/classification resolution (finite nine-bit `F2^9` state in the APS native convention, the exact 16-member `[9,4,4]` codeword set, 32 orbits, the named `sigil-profile-adapter.v1` seam, the `b6 <-> b7` coordinate involution, and wolf balance). The four unresolved topics were resolved in the Package 01 planning pass as documented product-owned design decisions (`docs/design/identity-input-treatment.md`), with the required system realization contracts in `docs/system-realization/`. The final mathematical glyph materialization (Package 05) and the draft (not accepted) smallest next change remain recorded in [ASH Trace](ASH-Trace) and `docs/ash-trace/` in the repository.
 
 Full detail: [`docs/architecture.md`](https://github.com/flynn33/Sigil/blob/main/docs/architecture.md).

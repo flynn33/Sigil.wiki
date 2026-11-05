@@ -14,10 +14,10 @@
 
 | Fixture | Signature prefix | Path signature prefix | Segments | Major crossings | Candidate |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `golden_mortal_a` | `d1c449480681` | `325751febea0` | 11 | 2 | 0 |
-| `golden_mortal_b` | `a30f0637d20e` | `0fa74b57db6f` | 12 | 3 | 0 |
-| `golden_mortal_c` | `fe6ad030656d` | `3a3164751a4f` | 12 | 3 | 0 |
-| `golden_mortal_d` | `1f83673aa6ff` | `17ea3da2c04c` | 12 | 2 | 0 |
+| `golden_mortal_a` | `e38d4ad28741` | `6dbb7aa5162e` | 13 | 2 | 0 |
+| `golden_mortal_b` | `518e517d7aff` | `0d976a83a569` | 14 | 3 | 0 |
+| `golden_mortal_c` | `60bfa9395601` | `d0198f4e3a19` | 13 | 3 | 0 |
+| `golden_mortal_d` | `441d655e515a` | `cf2491ac4bc3` | 11 | 2 | 0 |
 
 Fixture SVGs and the snapshot summary live in `ProjectEvidence/visible-glyph-snapshots/` in the repository.
 
@@ -25,6 +25,6 @@ Fixture SVGs and the snapshot summary live in `ProjectEvidence/visible-glyph-sna
 
 An additional personal-data carrier, encoder/decoder, or payload-recovery layer is **not** required (decision `SIGIL-DEC-2026-10-10-NO-EMBEDDING`). "Payload" in engine documentation means structured in-process values. Hidden geometry, digest linkage, mathematical transforms, and Flare isolation remain.
 
-The completed ASH source trace (`SIGIL-DEC-2026-10-09-ASH-TRACE`) records the behavior above as a bounded local digest-derived foundation: the identity-bearing intermediates are evidenced local substitutions relative to the governing ASH mathematics, whose canonical form the product direction requires. The results and the draft (not accepted) smallest next change are in [ASH Trace](ASH-Trace) and `docs/ash-trace/` in the repository. Package 01 (published 2026-11-04) added the identity/input treatment specification (`docs/design/identity-input-treatment.md`) and the system realization contracts (`docs/system-realization/`) that govern that future implementation; the engine behavior described above is unchanged in this phase.
+Package 02 (published 2026-11-04 at `PA.0.2.0` / build 3) implemented the source-backed identity pipeline over this bounded service: the standard numerology bridge, the finite nine-bit `F2^9` ASH state in the APS native convention, the exact 16-member `[9,4,4]` codeword set, orbit and classification, the named `sigil-profile-adapter.v1` seam, the `b6 <-> b7` coordinate involution, and wolf balance — all under `algorithmIdentity = sigil-identity-pipeline.v1`. The four golden-profile states are orbit members (none is a codeword). The final mathematical glyph materialization remains pending (Package 05); the visible renderer is a temporary stand-in. The completed ASH source trace ([ASH Trace](ASH-Trace), `docs/ash-trace/`), the Package 01 identity/input treatment specification (`docs/design/identity-input-treatment.md`), and the system realization contracts (`docs/system-realization/`) remain the governing references.
 
 Full detail: [`docs/visible-glyph-engine.md`](https://github.com/flynn33/Sigil/blob/main/docs/visible-glyph-engine.md) · [decision record](https://github.com/flynn33/Sigil/blob/main/docs/decisions/2026-10-10-no-personal-data-embedding.md).

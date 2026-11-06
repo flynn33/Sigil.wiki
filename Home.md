@@ -2,7 +2,7 @@
 
 Sigil is a native, local-first iOS application for deterministic ASH/WRW identity interpretation and Sigil generation. The canonical sigil form derives from ASH cosmological mathematics.
 
-**Current state:** version `PA.0.2.0` (build 3, pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, bounded local diagnostic capture and export, the standard numerology and ASH/APS identity resolution, and a bounded deterministic visible-glyph service (final ASH glyph materialization pending).
+**Current state:** version `PA.0.3.0` (build 4, pre-alpha), Phase 1 foundation — Forsetti-backed modular runtime, one SwiftUI dashboard module, source-authority gateways, bounded local diagnostic capture and export, the standard numerology and ASH/APS identity resolution, artifact-health validation over real records, real local-only encrypted persistence (AES-GCM with Keychain-backed keys), and a bounded deterministic visible-glyph service (final ASH glyph materialization pending).
 
 The repository documentation is the authoritative reference; these wiki pages are a narrative view for broader review.
 
@@ -17,6 +17,7 @@ The repository documentation is the authoritative reference; these wiki pages ar
 | ASH source trace (complete 2026-11-02; corrected 2026-11-03/04) | [ASH Trace](ASH-Trace) · `docs/ash-trace/` |
 | Diagnostics capability (capture, redaction, export) | `docs/diagnostics.md` |
 | Identity/input treatment specification (Package 01) | `docs/design/identity-input-treatment.md` |
+| Secure local storage design (Package 03) | `docs/design/secure-local-storage.md` |
 | System realization contracts (Package 01) | `docs/system-realization/` |
 | Verification and guardrails | [Release Governance](Release-Governance) · `docs/verification.md` |
 | Version policy | [Release Governance](Release-Governance) · `docs/release/version-policy.md` |

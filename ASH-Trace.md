@@ -30,6 +30,10 @@ The Package 01 remediation record (owner decision `SIGIL-DEC-2026-11-03-AUTONOMO
 
 The corrections are recorded in the trace ledger (`corrections_2026_11_03` field) and in the findings document; the historical trace text is preserved.
 
+## Follow-on implementation (Package 05, 2026-11-06)
+
+The trace's findings (the draft, not-accepted smallest next change) were realized as the Package 05 ASH-derived canonical glyph, published 2026-11-06 at `PA.0.5.0` / build 6: the visible vector paths are now a deterministic, source-backed branch fan projected from the integrity-verified canonical topology, driven by the decoded ASH state through a product-owned reference-to-APS message seam. The read-only trace itself changed no source; the implementation followed the recorded evidence and the owner's 2026-11-03 decision. Design rationale: [`docs/design/ash-derived-glyph.md`](https://github.com/flynn33/Sigil/blob/main/docs/design/ash-derived-glyph.md).
+
 ## What the trace does not do
 
 - It changes no application source, tests, dependencies, versions, or native project configuration.

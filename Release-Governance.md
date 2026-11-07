@@ -4,7 +4,7 @@
 
 Sigil versions use `STAGE.major.feature.patch` with stages `PA` (pre-alpha), `A` (alpha), and `R` (release). Current stage: `PA`.
 
-- The repository `VERSION` file is the source of truth (currently `PA.0.6.0`, build 7).
+- The repository `VERSION` file is the source of truth (currently `PA.0.6.1`, build 8).
 - The SigilApp marketing version (`MARKETING_VERSION`) and `CFBundleShortVersionString` track the repository `VERSION`; `CFBundleVersion`/`CURRENT_PROJECT_VERSION` remain the platform build number.
 - `CHANGELOG.md` must contain a heading matching the current `VERSION`; material repository changes include a changelog entry.
 
